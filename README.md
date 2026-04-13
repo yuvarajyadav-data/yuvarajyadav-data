@@ -12,4 +12,4 @@ Hi, I'm Yuvaraj 👋
 
 📫 Connect with me:
 LinkedIn: https://www.linkedin.com/in/yuvarajyada/
-Email: balayuvarajyadav
+Email: balayuvarajyadav@gmail.com
